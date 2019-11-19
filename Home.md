@@ -13,7 +13,7 @@
 2. Hvað gerist ef við tengjum digital skynjara við analog pinna?
 * Svar: Þá breytist aldrei neitt, peran er alltaf kveikt á með veikum straum vegna þess að gildið er ekki nógu hátt.
 ##  5.3 Using the Serial Monitor
-3.  Hvað þýðir 9600 baud í Serial.begin(9600) og hvað gerist ef þú breytir gildinu?
+1. Hvað þýðir 9600 baud í Serial.begin(9600) og hvað gerist ef þú breytir gildinu?
 * Svar: Það er defultið fyrir Arduino og prentar í rauninni ekkert. Ef þú breytir því þá fer einhvað að gerast.
 ## 5.4 Photorestistor (Analog Input)
 1. Útskýrðu færibreyturnar og gildin í map fallinu. Afhverju þarf úttakið í analogWrite að vera á bilinu 0-255?
